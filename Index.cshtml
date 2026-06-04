@@ -1,0 +1,20 @@
+@{
+    ViewData["Title"] = "Perfil do Aluno";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-sm">
+        <div class="card-header bg-primary text-white">
+            <h2 class="mb-0">Perfil do Aluno</h2>
+        </div>
+        <div class="card-body">
+            <p><strong>Nome:</strong> @ViewBag.Nome</p>
+            <p><strong>Curso:</strong> @ViewBag.Curso</p>
+            <p><strong>Semestre:</strong> @ViewBag.Semestre</p>
+            
+            <div class="mt-4">
+                <a href="/Aluno/Detalhes/1" class="btn btn-outline-primary">Ver Detalhes do Aluno (ID: 1)</a>
+            </div>
+        </div>
+    </div>
+</div>

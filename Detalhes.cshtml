@@ -1,0 +1,21 @@
+@{
+    ViewData["Title"] = "Detalhes do Aluno";
+}
+
+<div class="container mt-4">
+    <div class="card shadow-sm border-info">
+        <div class="card-header bg-info text-white">
+            <h2 class="mb-0">Detalhes Cadastrais</h2>
+        </div>
+        <div class="card-body">
+            <p><strong>ID Consultado:</strong> @ViewBag.Id</p>
+            <p><strong>Nome:</strong> @ViewBag.Nome</p>
+            <p><strong>RGM:</strong> @ViewBag.RGM</p>
+            <p><strong>Campus:</strong> @ViewBag.Campus</p>
+            
+            <div class="mt-4">
+                <a asp-controller="Aluno" asp-action="Index" class="btn btn-secondary">Voltar para o Perfil</a>
+            </div>
+        </div>
+    </div>
+</div>
